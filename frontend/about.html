@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About - Fake News</title>
+  <link rel="stylesheet" href="/frontend/assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Fake News Detection</h1>
+    <nav class="navbar-cards">
+      <a href="/frontend/index.html" class="nav-card">Home</a>
+      <a href="/frontend/about.html" class="nav-card">About</a>
+      <a href="/frontend/history.html" class="nav-card">History</a>
+      <a href="/" class="nav-card">API</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="about-hero fade-in-down">
+      <h2>About Our Project</h2>
+      <p class="subtitle">Fighting misinformation with advanced machine learning</p>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="about-grid">
+      <div class="about-card fade-in-up" style="animation-delay: 0.1s;">
+        <div class="card-icon">📰</div>
+        <h3>What is Fake News?</h3>
+        <p>Misinformation spread through news articles that contain false or misleading claims designed to deceive readers and influence public opinion.</p>
+      </div>
+
+      <div class="about-card fade-in-up" style="animation-delay: 0.2s;">
+        <div class="card-icon">🤖</div>
+        <h3>Our Solution</h3>
+        <p>We use advanced machine learning models (TF-IDF + Logistic Regression) trained on real datasets to analyze articles and determine their authenticity.</p>
+      </div>
+
+      <div class="about-card fade-in-up" style="animation-delay: 0.3s;">
+        <div class="card-icon">⚡</div>
+        <h3>Fast & Accurate</h3>
+        <p>Get instant results with high accuracy. Our model analyzes text patterns and linguistic features to identify potential misinformation quickly.</p>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works fade-in-up">
+      <h2>How It Works</h2>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h4>Input Article</h4>
+          <p>Submit article text on the Detection page</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h4>Process Text</h4>
+          <p>Backend vectorizes the text using TF-IDF</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h4>Predict</h4>
+          <p>ML model analyzes and predicts authenticity</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h4>View Result</h4>
+          <p>Results stored in Neon PostgreSQL history for reference</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="tech-stack fade-in-up">
+      <h2>Technology Stack</h2>
+      <div class="tech-grid">
+        <div class="tech-item">
+          <span class="tech-icon">🐍</span>
+          <h4>Python</h4>
+          <p>Backend logic</p>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🧠</span>
+          <h4>Scikit-learn</h4>
+          <p>ML algorithms</p>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🌐</span>
+          <h4>Flask</h4>
+          <p>Web framework</p>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">💾</span>
+          <h4>Neon PostgreSQL</h4>
+          <p>Data storage</p>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">🎨</span>
+          <h4>HTML/CSS</h4>
+          <p>Frontend design</p>
+        </div>
+        <div class="tech-item">
+          <span class="tech-icon">✨</span>
+          <h4>JavaScript</h4>
+          <p>Interactivity</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features fade-in-up">
+      <h2>Key Features</h2>
+      <ul class="feature-list">
+        <li><span class="check">✓</span> Real-time fake news detection</li>
+        <li><span class="check">✓</span> Prediction history tracking</li>
+        <li><span class="check">✓</span> User-friendly interface</li>
+        <li><span class="check">✓</span> Fast processing</li>
+        <li><span class="check">✓</span> Responsive design</li>
+        <li><span class="check">✓</span> Machine learning powered</li>
+      </ul>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section fade-in-up">
+      <h3>Ready to detect fake news?</h3>
+      <p>Start checking articles now</p>
+      <a href="/frontend/detect.html" class="btn cta-btn">Go to Detection</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© Fake News Detection</small>
+  </footer>
+</body>
+</html>
